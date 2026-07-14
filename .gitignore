@@ -1,0 +1,19 @@
+# Postgres Data
+pgdata/
+
+# Environment Variables
+.env
+.env.local
+
+# Node modules
+node_modules/
+
+# Go builds
+emag-backend
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out

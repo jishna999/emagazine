@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  emagazine-db:
+    image: postgres:14
+    container_name: emagazine-postgres
+    environment:
+      - POSTGRES_USER=emagazine
+      - POSTGRES_PASSWORD=emagazine
+      - POSTGRES_DB=emagazine_db
+    ports:
+      - "15432:5432" # Map host 15432 to container 5432 to avoid conflicts with Odoo
+    volumes:
+      - ./pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
